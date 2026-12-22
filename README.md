@@ -47,14 +47,14 @@
 
 2. **Ejecuta el programa:**
    ```bash
-   py Prueba_Trivial.py
+   py Trivial.py
    ```
 
 > ⚠️ Necesitas conexión a Internet, porque los Pokémon se piden a la API en cada pregunta.
 
 ## 📂 Estructura
 
-- `Prueba_Trivial.py`: código principal del juego.
+- `Trivial.py`: código principal del juego.
 - `Controles_Win.py`: navegación con flechas para Windows.
 - `Controles_Lin.py`: navegación por número para Linux y Mac.
 - `config.py`: códigos de colores compartidos.
