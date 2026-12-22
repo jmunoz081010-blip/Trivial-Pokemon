@@ -1,6 +1,6 @@
 import random
 import os
-
+from config import *
 import sys #Para instalar librerías si no están instaladas
 import subprocess #Para instalar librerías si no están instaladas
 import importlib #Para recargar módulos después de instalar librerías
@@ -25,7 +25,6 @@ if os.name == "nt":
     from Controles_Win import elegir_opciones, espera
 else:
     from Controles_Lin import elegir_opciones, espera
-from config import *
 #Llamada a la api
 def get_trivia_question(pokemon_id):
     url = f"https://pokeapi.co/api/v2/pokemon/{pokemon_id}"
